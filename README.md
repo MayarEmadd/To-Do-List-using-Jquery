@@ -25,7 +25,6 @@ This project allows users to navigate between multiple tabs and manage a dynamic
 # How To Run
 
 1. Clone the repository  
-2. Open the live demo from the link below  
+2. Open the live demo from the link below
 
-```bash
-git clone https://github.com/your-username/tabs-todo-app.git
+     https://mayaremadd.github.io/To-Do-List-using-Jquery/
